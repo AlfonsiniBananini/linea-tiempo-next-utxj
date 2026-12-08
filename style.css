@@ -349,6 +349,40 @@ main { padding: 2.5rem 0 4rem; }
 .event-place span { color: #dfc987; font-family: "Cinzel", serif; font-size: .72rem; letter-spacing: .06em; text-transform: uppercase; }
 .reflection { margin: 0; color: #edf3e3; line-height: 1.9; font-size: .98rem; }
 .reflection strong { color: #fff0bf; }
+.event-insights {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: .75rem;
+  margin-top: 1rem;
+  padding-top: 1rem;
+  border-top: 1px solid rgba(216,178,90,.14);
+}
+.insight-item {
+  min-width: 0;
+  padding: .85rem;
+  border-radius: 12px;
+  background: rgba(239,224,191,.045);
+  border: 1px solid rgba(216,178,90,.12);
+}
+.insight-item span {
+  display: block;
+  margin-bottom: .45rem;
+  color: var(--gold-soft);
+  font-family: "Cinzel", serif;
+  font-size: .64rem;
+  letter-spacing: .09em;
+  text-transform: uppercase;
+}
+.insight-item p {
+  margin: 0;
+  color: #e0e7d6;
+  line-height: 1.65;
+  font-size: .88rem;
+}
+.personal-challenge {
+  background: rgba(144,179,93,.08);
+  border-color: rgba(144,179,93,.22);
+}
 
 .evidence-column { padding: 1.2rem; align-self: stretch; }
 .evidence-column h4 { font-family: "Cinzel", serif; color: #fff1cc; margin: 0 0 1rem; font-size: 1.2rem; }
@@ -396,6 +430,7 @@ main { padding: 2.5rem 0 4rem; }
 @media (max-width: 980px) {
   .day-content { grid-template-columns: 1fr; }
   .photo-grid { grid-template-columns: repeat(3, 1fr); }
+  .event-insights { grid-template-columns: 1fr; }
 }
 @media (max-width: 760px) {
   .day-header { flex-direction: column; align-items: flex-start; }
