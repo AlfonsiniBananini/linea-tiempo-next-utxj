@@ -1,0 +1,159 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Bitácora personal de Alfonso Garcia Hernandez - Congreso Internacional NEXT UTXJ 2026.">
+  <title>Bitácora NEXT 2026 | Alfonso Garcia Hernandez</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700;800&family=IM+Fell+English:ital@0;1&family=Libre+Baskerville:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="ambient ambient-forest"></div>
+  <div class="ambient ambient-light"></div>
+  <header class="hero" id="inicio">
+    <nav class="topbar container">
+      <div class="brand">
+        <span class="triforce" aria-hidden="true"><span></span><span></span><span></span></span>
+        <div>
+          <p class="brand-kicker">Bitácora personal</p>
+          <p class="brand-title">NEXT 2026</p>
+        </div>
+      </div>
+      <div class="topbar-links">
+        <a href="#ruta">Recorrido</a>
+        <a href="#evidencias">Evidencias</a>
+        <a href="#compromiso">Compromiso</a>
+      </div>
+    </nav>
+
+    <div class="hero-inner container">
+      <div class="hero-copy">
+        <p class="eyebrow">2.º Congreso Internacional NEXT UTXJ · 2026</p>
+        <h1>Mi bitácora del <span>Congreso NEXT 2026</span></h1>
+        <p class="lead">
+          Soy <strong>Alfonso Garcia Hernandez</strong> y esta es mi bitácora personal del Congreso NEXT 2026.
+          Aquí reuní las conferencias y el taller que formaron parte de mi experiencia, junto con mis evidencias y
+          reflexiones sobre lo que aprendí en cada actividad.
+        </p>
+        <div class="hero-badges">
+          <span class="badge">Matrícula: 240904</span>
+          <span class="badge">ITIID · UTXJ</span>
+          <span class="badge">23–27 noviembre 2026</span>
+        </div>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#ruta">Ver recorrido</a>
+          <a class="btn btn-ghost" href="#evidencias">Ver evidencias</a>
+        </div>
+      </div>
+
+      <aside class="hero-card" aria-label="Datos del participante">
+        <div class="card-frame">
+          <p class="card-label">Datos del participante</p>
+          <h2>Alfonso Garcia Hernandez</h2>
+          <ul class="stats-list">
+            <li><span>Carrera</span><strong>Ingeniería en TI e Innovación Digital</strong></li>
+            <li><span>Área</span><strong>División de Carrera Área TI</strong></li>
+            <li><span>Evento</span><strong>Congreso NEXT 2026</strong></li>
+            <li><span>Actividades registradas</span><strong id="statCount">0</strong></li>
+          </ul>
+          <div class="navi-box">
+            <p><strong>Nota personal:</strong> Me gustó darle un toque visual inspirado en Ocarina of Time, pero el contenido refleja mi experiencia real en el congreso.</p>
+          </div>
+        </div>
+      </aside>
+    </div>
+  </header>
+
+  <main>
+    <section class="intro container">
+      <div class="panel parchment">
+        <p class="panel-kicker">Resumen</p>
+        <h2>Lo que viví en el congreso</h2>
+        <p>
+          Reuní las conferencias y el taller que aparecen en mi boleto del Congreso NEXT 2026, organizados por día.
+          Cada jornada incluye las actividades que registré y las evidencias fotográficas que tomé durante el evento.
+          Puedes dar clic en cualquier imagen para verla en tamaño grande.
+        </p>
+      </div>
+      <div class="panel stats-panel">
+        <div class="stat-rune"><span id="statDays">0</span><small>Días</small></div>
+        <div class="stat-rune"><span id="statTalks">0</span><small>Conferencias</small></div>
+        <div class="stat-rune"><span id="statWorkshops">0</span><small>Talleres</small></div>
+        <div class="stat-rune"><span id="statPhotos">0</span><small>Evidencias</small></div>
+      </div>
+    </section>
+
+    <section class="timeline-section container" id="ruta">
+      <div class="section-head">
+        <div>
+          <p class="panel-kicker">Línea de tiempo</p>
+          <h2>Actividades por día</h2>
+          <p class="section-copy">Las actividades están agrupadas por jornada, con sus evidencias y mis reflexiones personales.</p>
+        </div>
+        <div class="legend">
+          <span><i class="dot dot-talk"></i>Conferencia</span>
+          <span><i class="dot dot-workshop"></i>Taller</span>
+        </div>
+      </div>
+
+      <div class="controls" id="evidencias">
+        <div class="filter-group" id="dayFilters" aria-label="Filtro por día"></div>
+        <label class="type-filter">
+          <span>Tipo</span>
+          <select id="typeFilter">
+            <option value="all">Todas</option>
+            <option value="Conferencia magistral">Conferencia magistral</option>
+            <option value="Taller">Taller</option>
+          </select>
+        </label>
+      </div>
+
+      <div class="day-sections" id="daySections" aria-live="polite"></div>
+    </section>
+
+    <section class="commitment container" id="compromiso">
+      <div class="panel commitment-panel">
+        <p class="panel-kicker">Cierre</p>
+        <h2>Mi compromiso después del NEXT 2026</h2>
+        <p>
+          Después de participar en estas actividades, me quedo con una idea clara: la tecnología no solo se aprende, se practica
+          con responsabilidad. Mi compromiso es aplicar lo que vi en el congreso en mis proyectos escolares, fortalecer mis
+          bases de desarrollo, cuidar la seguridad, explorar la IA con criterio y trabajar en equipo con una visión más profesional.
+        </p>
+        <div class="commitment-items">
+          <div class="commitment-item"><span class="item-icon">◆</span><div><strong>Aplicar IA con criterio</strong><p>Usar herramientas modernas sin perder el pensamiento crítico.</p></div></div>
+          <div class="commitment-item"><span class="item-icon">◆</span><div><strong>Mejorar mi práctica técnica</strong><p>Llevar lo aprendido a proyectos reales, código limpio y aprendizaje continuo.</p></div></div>
+          <div class="commitment-item"><span class="item-icon">◆</span><div><strong>Cuidar la seguridad</strong><p>Tomar la ciberseguridad como parte esencial de cualquier solución.</p></div></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <p>Bitácora personal de Alfonso Garcia Hernandez · Congreso Internacional NEXT UTXJ 2026</p>
+      <p class="footer-small">Diseño visual inspirado en The Legend of Zelda: Ocarina of Time. Proyecto fan-made con fines académicos/personales.</p>
+    </div>
+  </footer>
+
+  <div class="lightbox" id="lightbox" hidden aria-hidden="true">
+    <button class="lightbox-close" id="lightboxClose" type="button" aria-label="Cerrar imagen">×</button>
+    <button class="lightbox-nav lightbox-prev" id="lightboxPrev" type="button" aria-label="Imagen anterior">‹</button>
+    <figure class="lightbox-figure">
+      <img id="lightboxImg" src="data:image/gif;base64,R0lGODlhAQABAAD/ACwAAAAAAQABAAACADs=" alt="">
+      <figcaption id="lightboxCaption"></figcaption>
+    </figure>
+    <button class="lightbox-nav lightbox-next" id="lightboxNext" type="button" aria-label="Imagen siguiente">›</button>
+  </div>
+
+  <button class="navi-pet" id="naviPet" type="button" aria-label="Interactuar con Navi">
+    <span class="navi-glow" aria-hidden="true"></span>
+    <img src="navi-pet/navi-icon.png" alt="Navi" class="navi-img" width="72" height="72">
+  </button>
+
+  <script src="script.js"></script>
+</body>
+</html>
